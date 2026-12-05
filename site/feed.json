@@ -9,18 +9,18 @@
   "schema": "https://compliancecheck.uk/schema.json",
   "source_repository": "https://github.com/CorPl/compliance-clock",
   "provenance": "Append-only ledger; every change is publicly auditable in the source repository history. Raw snapshots of official source pages are retained as evidence.",
-  "generated_at": "2026-12-04T05:57:20Z",
+  "generated_at": "2026-12-05T14:21:35Z",
   "disclaimer": "Information service reporting official sources; not legal, tax or professional advice. Verify against the linked official source before acting. Full terms: https://compliancecheck.uk/disclaimer.html",
   "freshness": {
-    "last_watcher_run": "2026-12-04T05:57:20Z",
+    "last_watcher_run": "2026-12-05T14:21:35Z",
     "last_ok_by_jurisdiction": {
-      "UK": "2026-12-04T05:56:56Z",
-      "FR": "2026-12-04T05:56:59Z",
-      "DE": "2026-12-04T05:57:14Z",
-      "PL": "2026-12-04T05:57:16Z",
-      "BE": "2026-12-04T05:57:17Z",
-      "RO": "2026-12-04T05:57:19Z",
-      "EU": "2026-12-04T05:57:20Z"
+      "UK": "2026-12-05T14:21:26Z",
+      "FR": "2026-12-05T14:21:28Z",
+      "DE": "2026-12-05T14:21:29Z",
+      "PL": "2026-12-05T14:21:32Z",
+      "BE": "2026-12-05T14:21:32Z",
+      "RO": "2026-12-05T14:21:34Z",
+      "EU": "2026-12-05T14:21:35Z"
     },
     "failing_sources": []
   },
