@@ -670,5 +670,13 @@
     "detected": "2026-12-05T14:21:35Z",
     "snapshot": "eu-ai-act/20261205-142135.html",
     "state": "pending-review"
+  },
+  {
+    "source": "eu-vida",
+    "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en",
+    "topic": "VAT in the Digital Age",
+    "detected": "2026-12-08T16:43:05Z",
+    "snapshot": "eu-vida/20261208-164305.html",
+    "state": "pending-review"
   }
 ]
