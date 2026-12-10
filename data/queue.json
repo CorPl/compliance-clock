@@ -686,5 +686,21 @@
     "detected": "2026-12-09T18:59:00Z",
     "snapshot": "eu-ai-act/20261209-185900.html",
     "state": "pending-review"
+  },
+  {
+    "source": "pl-ksef",
+    "url": "https://www.podatki.gov.pl/ksef/",
+    "topic": "KSeF",
+    "detected": "2026-12-10T20:53:18Z",
+    "snapshot": "pl-ksef/20261210-205318.html",
+    "state": "pending-review"
+  },
+  {
+    "source": "eu-vida",
+    "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en",
+    "topic": "VAT in the Digital Age",
+    "detected": "2026-12-10T20:53:23Z",
+    "snapshot": "eu-vida/20261210-205323.html",
+    "state": "pending-review"
   }
 ]
