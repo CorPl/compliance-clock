@@ -702,5 +702,13 @@
     "detected": "2026-12-10T20:53:23Z",
     "snapshot": "eu-vida/20261210-205323.html",
     "state": "pending-review"
+  },
+  {
+    "source": "eu-ai-act",
+    "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+    "topic": "EU AI Act",
+    "detected": "2026-12-11T21:58:26Z",
+    "snapshot": "eu-ai-act/20261211-215826.html",
+    "state": "pending-review"
   }
 ]
