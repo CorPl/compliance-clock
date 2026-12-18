@@ -726,5 +726,13 @@
     "detected": "2026-12-17T11:41:40Z",
     "snapshot": "eu-ai-act/20261217-114140.html",
     "state": "pending-review"
+  },
+  {
+    "source": "pl-ksef",
+    "url": "https://www.podatki.gov.pl/ksef/",
+    "topic": "KSeF",
+    "detected": "2026-12-18T11:19:15Z",
+    "snapshot": "pl-ksef/20261218-111915.html",
+    "state": "pending-review"
   }
 ]
