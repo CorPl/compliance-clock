@@ -734,5 +734,13 @@
     "detected": "2026-12-18T11:19:15Z",
     "snapshot": "pl-ksef/20261218-111915.html",
     "state": "pending-review"
+  },
+  {
+    "source": "eu-vida",
+    "url": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en",
+    "topic": "VAT in the Digital Age",
+    "detected": "2026-12-19T10:46:38Z",
+    "snapshot": "eu-vida/20261219-104638.html",
+    "state": "pending-review"
   }
 ]
