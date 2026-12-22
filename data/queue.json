@@ -750,5 +750,13 @@
     "detected": "2026-12-21T12:59:33Z",
     "snapshot": "pl-ksef/20261221-125933.html",
     "state": "pending-review"
+  },
+  {
+    "source": "ro-efactura",
+    "url": "https://mfinante.gov.ro/ro/web/efactura",
+    "topic": "e-Factura",
+    "detected": "2026-12-22T12:42:59Z",
+    "snapshot": "ro-efactura/20261222-124259.html",
+    "state": "pending-review"
   }
 ]
