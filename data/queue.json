@@ -774,5 +774,21 @@
     "detected": "2026-12-30T12:50:19Z",
     "snapshot": "fr-einvoicing/20261230-125019.html",
     "state": "pending-review"
+  },
+  {
+    "source": "uk-hmrc-mtd-it",
+    "url": "https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax",
+    "topic": "Making Tax Digital for Income Tax",
+    "detected": "2026-12-31T13:06:04Z",
+    "snapshot": "uk-hmrc-mtd-it/20261231-130604.html",
+    "state": "pending-review"
+  },
+  {
+    "source": "pl-ksef",
+    "url": "https://www.podatki.gov.pl/ksef/",
+    "topic": "KSeF",
+    "detected": "2026-12-31T13:07:17Z",
+    "snapshot": "pl-ksef/20261231-130717.html",
+    "state": "pending-review"
   }
 ]
