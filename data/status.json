@@ -1,7 +1,7 @@
 {
   "sources": {
     "uk-hmrc-mtd-it": {
-      "last_ok": "2026-12-31T13:06:04Z",
+      "last_ok": "2027-01-01T13:39:18Z",
       "last_error": null,
       "consecutive_failures": 0,
       "urls": {
@@ -14,7 +14,7 @@
       "escalated": false
     },
     "uk-hmrc-mtd-collection": {
-      "last_ok": "2026-12-31T13:06:05Z",
+      "last_ok": "2027-01-01T13:39:19Z",
       "last_error": null,
       "consecutive_failures": 0,
       "urls": {
@@ -27,7 +27,7 @@
       "escalated": false
     },
     "uk-hmrc-sa-deadlines": {
-      "last_ok": "2026-12-31T13:06:06Z",
+      "last_ok": "2027-01-01T13:39:19Z",
       "last_error": null,
       "consecutive_failures": 0,
       "urls": {
@@ -40,7 +40,7 @@
       "escalated": false
     },
     "uk-vat-registration": {
-      "last_ok": "2026-12-31T13:06:06Z",
+      "last_ok": "2027-01-01T13:39:19Z",
       "last_error": null,
       "consecutive_failures": 0,
       "urls": {
@@ -53,7 +53,7 @@
       "escalated": false
     },
     "uk-companies-house-idv": {
-      "last_ok": "2026-12-31T13:06:07Z",
+      "last_ok": "2027-01-01T13:39:19Z",
       "last_error": null,
       "consecutive_failures": 0,
       "urls": {
@@ -66,7 +66,7 @@
       "escalated": false
     },
     "uk-companies-house-changes": {
-      "last_ok": "2026-12-31T13:06:07Z",
+      "last_ok": "2027-01-01T13:39:20Z",
       "last_error": null,
       "consecutive_failures": 0,
       "urls": {
@@ -79,7 +79,7 @@
       "escalated": false
     },
     "uk-employer-deadlines": {
-      "last_ok": "2026-12-31T13:06:08Z",
+      "last_ok": "2027-01-01T13:39:20Z",
       "last_error": null,
       "consecutive_failures": 0,
       "urls": {
@@ -92,7 +92,7 @@
       "escalated": false
     },
     "uk-renters-rights": {
-      "last_ok": "2026-12-31T13:06:09Z",
+      "last_ok": "2027-01-01T13:39:21Z",
       "last_error": null,
       "consecutive_failures": 0,
       "urls": {
@@ -107,10 +107,10 @@
     "fr-einvoicing": {
       "last_ok": "2026-12-30T12:50:19Z",
       "last_error": {
-        "at": "2026-12-31T13:06:09Z",
+        "at": "2027-01-01T13:39:21Z",
         "error": "https://www.impots.gouv.fr/professionnel/je-passe-la-facturation-electronique -> collapsed: content collapsed 4408->969 chars"
       },
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "urls": {
         "https://www.impots.gouv.fr/professionnel/je-passe-la-facturation-electronique": {
           "last_hash": "72263c99128982bd6d05f3d278f6a239a152b858ebc0c034db7582bb6974bd15",
@@ -123,10 +123,10 @@
     "de-erechnung": {
       "last_ok": "2026-12-28T14:16:46Z",
       "last_error": {
-        "at": "2026-12-31T13:07:12Z",
+        "at": "2027-01-01T13:40:23Z",
         "error": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html -> error: HTTPError: HTTP Error 503: Service Temporarily Unavailable; https://e-rechnung-bund.de/ -> error: URLError: <urlopen error _ssl.c:994: The handshake operation timed out>; https://www.gesetze-im-internet.de/ustg_1980/__14.html -> error: URLError: <urlopen error timed out>"
       },
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "urls": {
         "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html": {
           "last_hash": "81507175d35802dc5de1ddfb3dca3a11ec7bede4035c210024fcc3a7a3c5a5fe",
@@ -145,7 +145,7 @@
       "escalated": false
     },
     "pl-ksef": {
-      "last_ok": "2026-12-31T13:07:17Z",
+      "last_ok": "2027-01-01T13:40:27Z",
       "last_error": {
         "at": "2026-08-30T10:29:19Z",
         "error": "https://www.podatki.gov.pl/ksef/ -> collapsed: content collapsed 2987->83 chars"
@@ -161,7 +161,7 @@
       "escalated": false
     },
     "be-efactuur": {
-      "last_ok": "2026-12-31T13:07:17Z",
+      "last_ok": "2027-01-01T13:40:28Z",
       "last_error": {
         "at": "2026-12-22T12:42:57Z",
         "error": "https://efactuur.belgium.be/nl -> error: URLError: <urlopen error [Errno 101] Network is unreachable>"
@@ -169,7 +169,7 @@
       "consecutive_failures": 0,
       "urls": {
         "https://efactuur.belgium.be/nl": {
-          "last_hash": "d4aa6cf66bf59003ce35f2349521292ea10c14d1cb7f68d1d9761dc272864f8c",
+          "last_hash": "39d30e11ed2e4232479ee810ea16790e06e15e9962c2cd9cf5dc0faf027fb14b",
           "last_len": 2671
         }
       },
@@ -177,7 +177,7 @@
       "escalated": false
     },
     "ro-efactura": {
-      "last_ok": "2026-12-31T13:07:20Z",
+      "last_ok": "2027-01-01T13:40:30Z",
       "last_error": {
         "at": "2026-10-05T12:17:20Z",
         "error": "https://mfinante.gov.ro/ro/web/efactura -> error: URLError: <urlopen error timed out>"
@@ -193,7 +193,7 @@
       "escalated": false
     },
     "eu-vida": {
-      "last_ok": "2026-12-31T13:07:20Z",
+      "last_ok": "2027-01-01T13:40:31Z",
       "last_error": {
         "at": "2026-12-09T18:59:00Z",
         "error": "https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en -> error: HTTPError: HTTP Error 429: Too Many Requests"
@@ -209,7 +209,7 @@
       "escalated": false
     },
     "eu-ai-act": {
-      "last_ok": "2026-12-31T13:07:21Z",
+      "last_ok": "2027-01-01T13:40:31Z",
       "last_error": {
         "at": "2026-10-29T11:31:18Z",
         "error": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai -> error: HTTPError: HTTP Error 403: Forbidden"
@@ -225,5 +225,5 @@
       "escalated": false
     }
   },
-  "last_run": "2026-12-31T13:07:21Z"
+  "last_run": "2027-01-01T13:40:31Z"
 }

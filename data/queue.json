@@ -790,5 +790,13 @@
     "detected": "2026-12-31T13:07:17Z",
     "snapshot": "pl-ksef/20261231-130717.html",
     "state": "pending-review"
+  },
+  {
+    "source": "be-efactuur",
+    "url": "https://efactuur.belgium.be/nl",
+    "topic": "Peppol e-invoicing",
+    "detected": "2027-01-01T13:40:28Z",
+    "snapshot": "be-efactuur/20270101-134028.html",
+    "state": "pending-review"
   }
 ]
